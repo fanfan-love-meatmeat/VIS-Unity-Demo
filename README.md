@@ -8,7 +8,11 @@
 
 This Unity demo shows how the **Voxel Intrusion Score (VIS)** quantifies spatial intrusion as a tracked vehicle navigates synthetic crop rows. The algorithm uses spatial hashing to retrieve nearby crop-voxel centers for each track-voxel center. The demo displays per-update VIS and the episode-level **Voxel Intrusion Volume Proxy**, together with a top-down view and onboard RGB/depth previews. Both quantities use a center-proximity criterion; neither represents exact geometric intersection volume or measured crop damage.
 
-**Source paper:** *Digital Twin–Enabled Physical–Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback* (DOI to be added after publication).
+**Source paper**
+
+Jiali Fan, Jun Wang, Dongfang Li, Shuo Kang, Sifang Long, Yiting Chen, Xuanhe Fu, Chengzhong Pan, Yizhou Li, and Fuxin Ye (2026). [Digital Twin–Enabled Physical–Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback](https://doi.org/10.1016/j.jii.2026.101257). *Journal of Industrial Information Integration*, Article 101257.
+
+**DOI** [10.1016/j.jii.2026.101257](https://doi.org/10.1016/j.jii.2026.101257)
 
 The VIS calculation corresponds to Section 4.3, Equations (3)–(8), and Algorithm 1 of the paper. The project includes synthetic example data.
 
@@ -101,6 +105,24 @@ Make adjustments outside Play mode and save the scene (**Ctrl+S**) to retain the
 | ObserverCamera | Transform; Camera → Size | Adjust the fixed top-down view. |
 | ObserverCamera | Observer Crop Transparency → Opacity | Adjust crop opacity in the top-down and Scene views. |
 
+## Citation
+
+If you use this demo or the VIS calculation method in your research, please cite the following paper.
+
+```bibtex
+@article{Fan2026VIS,
+  author  = {Fan, Jiali and Wang, Jun and Li, Dongfang and Kang, Shuo and
+             Long, Sifang and Chen, Yiting and Fu, Xuanhe and Pan, Chengzhong and
+             Li, Yizhou and Ye, Fuxin},
+  title   = {Digital Twin--Enabled Physical--Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback},
+  journal = {Journal of Industrial Information Integration},
+  year    = {2026},
+  pages   = {101257},
+  doi     = {10.1016/j.jii.2026.101257},
+  url     = {https://doi.org/10.1016/j.jii.2026.101257}
+}
+```
+
 ## License and Commercial Authorization
 
 This project is provided for **non-commercial research and evaluation** under the [Custom Non-Commercial Research and Evaluation License](LICENSE.md#english). Use, modification, and redistribution must comply with that license. Commercial use requires separate written authorization. Please contact the corresponding author of the source paper at [jwang@zju.edu.cn](mailto:jwang@zju.edu.cn). Any patent license is limited to the scope expressly specified in the license document.
@@ -119,7 +141,11 @@ This project makes its source code available subject to restrictions on use. It 
 
 本 Unity Demo 演示履带车辆在合成作物行内导航时，如何通过**体素侵入评分（Voxel Intrusion Score，VIS）**量化空间侵入。算法利用空间哈希，为各履带体素中心检索邻近的作物体素中心。Demo 显示单次更新 VIS 和回合级**体素侵入体积代理量（Voxel Intrusion Volume Proxy）**，并提供俯视画面及车载 RGB／深度预览。两种量均采用中心邻近判据，不是精确的几何相交体积或实测作物损伤。
 
-**来源论文：** *Digital Twin–Enabled Physical–Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback*（发表后补充 DOI）。
+**来源论文**
+
+Jiali Fan, Jun Wang, Dongfang Li, Shuo Kang, Sifang Long, Yiting Chen, Xuanhe Fu, Chengzhong Pan, Yizhou Li, and Fuxin Ye (2026). [Digital Twin–Enabled Physical–Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback](https://doi.org/10.1016/j.jii.2026.101257). *Journal of Industrial Information Integration*, Article 101257.
+
+**DOI** [10.1016/j.jii.2026.101257](https://doi.org/10.1016/j.jii.2026.101257)
 
 VIS 计算对应论文第 4.3 节、式（3）–（8）及算法 1。项目包含合成示例数据。
 
@@ -211,6 +237,24 @@ VIS 面板显示当前回合编号、左履带 VIS、右履带 VIS、实时总 V
 | TrackedVehicle | Arrow Visualizer | 调整箭头显隐、颜色、长度、粗细、高度及转向指令文字；Editor Preview Offset 用于非 Play 状态预览。 |
 | ObserverCamera | Transform；Camera → Size | 调整固定俯视画面。 |
 | ObserverCamera | Observer Crop Transparency → Opacity | 调整俯视及 Scene 视图中的作物透明度。 |
+
+## 引用方式
+
+如果您在研究中使用本演示项目或 VIS 计算方法，请引用以下论文。
+
+```bibtex
+@article{Fan2026VIS,
+  author  = {Fan, Jiali and Wang, Jun and Li, Dongfang and Kang, Shuo and
+             Long, Sifang and Chen, Yiting and Fu, Xuanhe and Pan, Chengzhong and
+             Li, Yizhou and Ye, Fuxin},
+  title   = {Digital Twin--Enabled Physical--Virtual Integration for Dense Crop-Row Navigation: Depth-Based Reinforcement Learning with Voxel Intrusion Feedback},
+  journal = {Journal of Industrial Information Integration},
+  year    = {2026},
+  pages   = {101257},
+  doi     = {10.1016/j.jii.2026.101257},
+  url     = {https://doi.org/10.1016/j.jii.2026.101257}
+}
+```
 
 ## 使用许可与商业授权
 
